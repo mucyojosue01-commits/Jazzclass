@@ -1,0 +1,9 @@
+{
+  "project": "Jazzclass",
+  "project_ref": "nsuejztgfgcpnqvlbivm",
+  "region": "eu-west-3",
+  "status": "INACTIVE",
+  "checked_utc": "2026-12-02T16:02:59.225Z",
+  "backup_status": "NOT_EXPORTED",
+  "reason": "Supabase database tools unavailable while project is inactive"
+}
